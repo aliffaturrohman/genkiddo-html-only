@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syarat dan Ketentuan - GenKiddo Academy</title>
+  <meta name="description" content="Syarat dan Ketentuan GenKiddo Academy - Aturan penggunaan layanan kursus koding dan AI untuk anak.">
+  <link rel="icon" type="image/svg+xml" href="images/logo-genkiddo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@iconify/iconify@latest/dist/iconify.min.js"></script>
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" class="fixed top-0 w-full z-50 transition-transform duration-500 bg-white shadow" style="transform: translateY(0);">
+    <div class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+      <a href="index.html"><img height="100" width="130" src="images/navbar-genkiddo.png" alt="GenKiddo" class="w-32"></a>
+      <div class="hidden lg:flex gap-8 items-center ml-auto mr-8">
+        <a href="index.html" class="font-medium transition text-gray-800 hover:text-orange-600">Beranda</a>
+        <a href="kursus.html" class="font-medium transition text-gray-800 hover:text-orange-600">Kursus</a>
+        <a href="partnership.html" class="font-medium transition text-gray-800 hover:text-orange-600">Partnership</a>
+        <a href="tentang.html" class="font-medium transition text-gray-800 hover:text-orange-600">Tentang Kami</a>
+      </div>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="login.html" class="auth-login-btn px-6 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Masuk</a>
+        <a href="dashboard/index.html" class="auth-dashboard-btn px-6 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Dashboard</a>
+        <button class="auth-logout-btn px-6 py-2 bg-red-500 text-white rounded-full hover:bg-red-600 transition" style="display:none" onclick="localStorage.removeItem('genkiddo_token');localStorage.removeItem('genkiddo_user');window.location.href='index.html'">Keluar</button>
+      </div>
+      <button id="mobile-menu-toggle" class="lg:hidden ml-auto" aria-label="Toggle Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="lg:hidden bg-white shadow-lg px-6 pb-4" style="display:none">
+      <div class="flex flex-col gap-4">
+        <a href="index.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Beranda</a>
+        <a href="kursus.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Kursus</a>
+        <a href="partnership.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Partnership</a>
+        <a href="tentang.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Tentang Kami</a>
+        <a href="login.html" class="auth-login-btn inline-block self-baseline px-6 md:px-12 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Masuk</a>
+        <a href="dashboard/index.html" class="auth-dashboard-btn inline-block self-baseline px-6 md:px-12 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Dashboard</a>
+        <button class="auth-logout-btn inline-block self-baseline px-6 md:px-12 py-2 bg-red-500 text-white rounded-full hover:bg-red-600 transition" style="display:none" onclick="localStorage.removeItem('genkiddo_token');localStorage.removeItem('genkiddo_user');window.location.href='index.html'">Keluar</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== CONTENT ========== -->
+  <main class="pt-28 md:pt-36 pb-20 px-6 md:px-10 max-w-4xl mx-auto">
+    <h1 class="text-3xl md:text-4xl font-bold font-poppins text-neutral-800 mb-2">Syarat dan Ketentuan</h1>
+    <p class="text-sm text-neutral-500 font-tiktok-sans mb-8">Terakhir diperbarui: Juli 2026</p>
+
+    <div class="font-tiktok-sans text-neutral-700 leading-relaxed space-y-6">
+      <p>Dengan menggunakan layanan GenKiddo Academy ("GenKiddo", "kami", "kita"), Anda menyetujui Syarat dan Ketentuan berikut. Harap baca dengan saksama sebelum mendaftar atau menggunakan layanan kami.</p>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">1. Definisi</h2>
+      <ul class="list-disc pl-6 space-y-1">
+        <li><strong>Layanan:</strong> Platform pembelajaran koding dan AI untuk anak usia 5-12 tahun, termasuk layanan online (GenConnect, GenLive) dan offline (GenHome, GenSquad).</li>
+        <li><strong>Pengguna:</strong> Orang tua/wali yang mendaftarkan anak mereka untuk mengikuti program GenKiddo.</li>
+        <li><strong>Siswa:</strong> Anak dari Pengguna yang mengikuti program pembelajaran.</li>
+        <li><strong>LMS:</strong> Learning Management System milik GenKiddo untuk pengelolaan pembelajaran.</li>
+      </ul>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">2. Pendaftaran dan Akun</h2>
+      <ul class="list-disc pl-6 space-y-1">
+        <li>Pengguna harus memberikan informasi yang akurat dan lengkap saat pendaftaran.</li>
+        <li>Pengguna bertanggung jawab penuh atas keamanan akun dan kata sandi.</li>
+        <li>Satu akun dapat digunakan untuk mendaftarkan lebih dari satu siswa.</li>
+        <li>GenKiddo berhak menolak atau membatalkan pendaftaran jika informasi yang diberikan tidak valid.</li>
+      </ul>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">3. Program dan Biaya</h2>
+      <ul class="list-disc pl-6 space-y-1">
+        <li>Biaya program tercantum pada halaman pendaftaran dan bersifat mengikat setelah pembayaran dikonfirmasi.</li>
+        <li>Pembayaran harus dilakukan sesuai dengan metode yang tersedia sebelum program dimulai.</li>
+        <li>GenKiddo berhak mengubah harga program dengan pemberitahuan terlebih dahulu.</li>
+        <li>Pembatalan pendaftaran dikenakan kebijakan refund yang berlaku.</li>
+      </ul>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">4. Kebijakan Pembatalan dan Refund</h2>
+      <ul class="list-disc pl-6 space-y-1">
+        <li>Pembatalan 7+ hari sebelum program dimulai: refund 100%.</li>
+        <li>Pembatalan 3-6 hari sebelum program dimulai: refund 50%.</li>
+        <li>Pembatalan kurang dari 3 hari sebelum program dimulai: tidak ada refund.</li>
+        <li>GenKiddo berhak membatalkan program jika kuota minimum tidak terpenuhi dengan refund penuh.</li>
+      </ul>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">5. Hak Kekayaan Intelektual</h2>
+      <p>Semua materi pembelajaran, kurikulum, modul, dan konten di platform GenKiddo dilindungi hak cipta. Pengguna dilarang memperbanyak, mendistribusikan, atau menggunakan konten untuk tujuan komersial tanpa izin tertulis dari GenKiddo.</p>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">6. Tanggung Jawab Pengguna</h2>
+      <ul class="list-disc pl-6 space-y-1">
+        <li>Pengguna bertanggung jawab mengawasi siswa selama sesi pembelajaran online.</li>
+        <li>Pengguna tidak boleh menyalahgunakan platform untuk aktivitas yang melanggar hukum.</li>
+        <li>Pengguna wajib menjaga kerahasiaan data login akun.</li>
+      </ul>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">7. Batasan Tanggung Jawab</h2>
+      <p>GenKiddo tidak bertanggung jawab atas kerugian tidak langsung yang timbul dari penggunaan layanan, termasuk namun tidak terbatas pada kehilangan data atau gangguan teknis di luar kendali kami.</p>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">8. Perubahan Ketentuan</h2>
+      <p>GenKiddo berhak mengubah Syarat dan Ketentuan ini sewaktu-waktu. Perubahan akan diumumkan melalui website dan email kepada pengguna terdaftar. Penggunaan layanan setelah perubahan berlaku menandakan persetujuan Anda terhadap ketentuan yang baru.</p>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">9. Hukum yang Berlaku</h2>
+      <p>Syarat dan Ketentuan ini diatur oleh hukum Negara Kesatuan Republik Indonesia. Setiap sengketa yang timbul akan diselesaikan melalui musyawarah atau, jika tidak tercapai, melalui pengadilan yang berwenang di Surabaya.</p>
+
+      <h2 class="text-xl font-bold font-poppins text-neutral-800 mt-8 mb-3">10. Kontak</h2>
+      <p>Jika Anda memiliki pertanyaan tentang Syarat dan Ketentuan ini, silakan hubungi:</p>
+      <ul class="list-disc pl-6 space-y-1">
+        <li>Email: info@genkiddo.id</li>
+        <li>WhatsApp: +62851-7746-0848</li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="w-full h-auto px-10 lg:px-20 bg-gradient-to-b from-[#F86300] to-[#FF9E4A] py-16">
+    <div class="flex flex-col md:flex-row gap-y-6 md:gap-y-0 justify-between gap-x-4">
+      <div class="flex flex-col justify-start">
+        <div class="mb-4"><img src="images/logo-white.svg" alt="genkiddo" class="w-44"></div>
+        <div class="w-full lg:w-[442px] text-white text-sm md:text-md font-normal font-tiktok-sans leading-normal text-justify">GenKiddo Academy adalah platform kursus Koding dan AI untuk anak usia sekolah dasar berbasis LMS. Dengan misi utama untuk memberdayakan generasi muda Indonesia dengan keterampilan digital untuk menghadapi tantangan masa depan.</div>
+      </div>
+      <div class="h-fit flex-col justify-start items-start gap-1.5 inline-flex">
+        <div class="text-white text-sm md:text-xl font-bold font-tiktok-sans">Informasi</div>
+        <div class="flex-col justify-start items-start gap-0.75 flex">
+          <a href="kursus.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Program Kursus</a>
+          <a href="partnership.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Program Partnership</a>
+          <a href="tentang.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Tentang Kami</a>
+          <a href="kebijakan-privasi.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Kebijakan Privasi</a>
+          <a href="syarat-ketentuan.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Syarat dan Ketentuan</a>
+        </div>
+      </div>
+      <div class="flex-col justify-start items-start gap-1.5 inline-flex">
+        <div class="text-white text-sm md:text-xl font-bold font-tiktok-sans">Kontak Kami</div>
+        <div class="flex-col justify-start items-start gap-0.75 flex">
+          <div class="text-white text-sm md:text-md font-normal font-tiktok-sans">Email : info@genkiddo.id</div>
+          <div class="text-white text-sm md:text-md font-normal font-tiktok-sans">WA : +62851-7746-0848</div>
+        </div>
+        <div class="flex-col justify-start items-start gap-1.5 flex">
+          <div class="text-white text-sm md:text-md font-normal font-tiktok-sans">Jl. Teknik Kimia Keputih, Sukolilo<br>Surabaya, Jawa Timur 60111</div>
+        </div>
+      </div>
+      <div class="flex-col justify-start items-start gap-1.5 inline-flex">
+        <div class="text-white text-sm md:text-xl font-bold font-tiktok-sans">Ikuti Kami</div>
+        <a href="https://www.instagram.com/genkiddo.id" target="_blank" class="flex items-center gap-1.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="#fff" d="M13.028 2c1.125.003 1.696.009 2.189.023l.194.007c.224.008.445.018.712.03c1.064.05 1.79.218 2.427.465c.66.254 1.216.598 1.772 1.153a4.9 4.9 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428c.012.266.022.487.03.712l.006.194c.015.492.021 1.063.023 2.188l.001.746v1.31a79 79 0 0 1-.023 2.188l-.006.194c-.008.225-.018.446-.03.712c-.05 1.065-.22 1.79-.466 2.428a4.9 4.9 0 0 1-1.153 1.772a4.9 4.9 0 0 1-1.772 1.153c-.637.247-1.363.415-2.427.465l-.712.03l-.194.006c-.493.014-1.064.021-2.189.023l-.746.001h-1.309a78 78 0 0 1-2.189-.023l-.194-.006a63 63 0 0 1-.712-.031c-1.064-.05-1.79-.218-2.428-.465a4.9 4.9 0 0 1-1.771-1.153a4.9 4.9 0 0 1-1.154-1.772c-.247-.637-.415-1.363-.465-2.428l-.03-.712l-.005-.194A79 79 0 0 1 2 13.028v-2.056a79 79 0 0 1 .022-2.188l.007-.194c.008-.225.018-.446.03-.712c.05-1.065.218-1.79.465-2.428A4.9 4.9 0 0 1 3.68 3.678a4.9 4.9 0 0 1 1.77-1.153c.638-.247 1.363-.415 2.428-.465c.266-.012.488-.022.712-.03l.194-.006a79 79 0 0 1 2.188-.023zM12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10m0 2a3 3 0 1 1 .001 6a3 3 0 0 1 0-6m5.25-3.5a1.25 1.25 0 0 0 0 2.5a1.25 1.25 0 0 0 0-2.5"/></svg>
+          <span class="text-white text-sm md:text-md font-normal font-tiktok-sans">@GenKiddo.id</span>
+        </a>
+        <a href="https://www.tiktok.com/@GenKiddo.id" target="_blank" class="flex items-center gap-1.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="#fff" d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6c0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64c0 3.33 2.76 5.7 5.69 5.7c3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48"/></svg>
+          <span class="text-white text-sm md:text-md font-normal font-tiktok-sans">@GenKiddo.id</span>
+        </a>
+        <a href="https://facebook.com/GenKiddo.id" target="_blank" class="flex items-center gap-1.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="#fff" d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95"/></svg>
+          <span class="text-white text-sm md:text-md font-normal font-tiktok-sans">@GenKiddo.id</span>
+        </a>
+        <a href="https://www.youtube.com/@GenKiddoAcademy" target="_blank" class="flex items-center gap-1.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" fill-rule="evenodd"><path d="m12.593 23.258-.011.002-.071.035-.02.004-.014-.004-.071-.035q-.016-.005-.024.005l-.004.01-.017.428.005.02.01.013.104.074.015.004.012-.004.104-.074.012-.016.004-.017-.017-.427q-.004-.016-.017-.018m.265-.113-.013.002-.185.093-.01.01-.003.011.018.43.005.012.008.007.201.093q.019.005.029-.008l.004-.014-.034-.614q-.005-.018-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014-.034.614q.001.018.017.024l.015-.002.201-.093.01-.008.004-.011.017-.43-.003-.012-.01-.01z"/><path fill="#fff" d="M12 4c.855 0 1.732.022 2.582.058l1.004.048.961.057.9.061.822.064a3.8 3.8 0 0 1 3.494 3.423l.04.425.075.91c.07.943.122 1.971.122 2.954s-.052 2.011-.122 2.954l-.075.91-.04.425a3.8 3.8 0 0 1-3.495 3.423l-.82.063-.9.062-.962.057-1.004.048A62 62 0 0 1 12 20a62 62 0 0 1-2.582-.058l-1.004-.048-.961-.057-.9-.062-.822-.063a3.8 3.8 0 0 1-3.494-3.423l-.04-.425-.075-.91A41 41 0 0 1 2 12c0-.983.052-2.011.122-2.954l.075-.91.04-.425A3.8 3.8 0 0 1 5.73 4.288l.821-.064.9-.061.962-.057l1.004-.048A62 62 0 0 1 12 4m-2 5.575v4.85c0 .462.5.75.9.52l4.2-2.425a.6.6 0 0 0 0-1.04l-4.2-2.424a.6.6 0 0 0-.9.52Z"/></g></svg>
+          <span class="text-white text-sm md:text-md font-normal font-tiktok-sans">GenKiddo Academy</span>
+        </a>
+      </div>
+    </div>
+    <div class="flex item-end justify-center text-center text-white text-sm font-medium font-tiktok-sans leading-normal mt-10">© 2026, GenKiddo Academy - All Rights Reserved</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

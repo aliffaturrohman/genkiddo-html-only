@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - GenKiddo Academy</title>
+  <link rel="icon" type="image/svg+xml" href="../images/logo-genkiddo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@iconify/iconify@latest/dist/iconify.min.js"></script>
+  <script>if(!localStorage.getItem('genkiddo_token')) window.location.href='../login.html';</script>
+  <style>
+    .admin-link { display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-radius: 12px; transition: all 0.2s; font-family: var(--font-poppins); font-size: 14px; font-weight: 500; }
+    .admin-link:hover { background-color: rgba(255,255,255,0.1); color: #ffffff; }
+    .admin-link.active { background-color: rgba(255,255,255,0.12); color: #ffffff; font-weight: 600; }
+  </style>
+</head>
+<body class="bg-[#F8F9FA]">
+
+<div class="flex min-h-screen">
+  <!-- Dark Sidebar Desktop -->
+  <aside class="hidden lg:flex lg:flex-col w-60 bg-[#171717] shadow-sm fixed h-full z-30">
+    <div class="p-6 border-b border-white/10">
+      <div class="flex items-center gap-3">
+        <img height="32" width="32" src="../images/logo-genkiddo.svg" alt="GenKiddo" class="w-8">
+        <span class="text-white font-bold font-poppins text-lg">GenKiddo</span>
+      </div>
+    </div>
+    <nav class="flex-1 p-4 space-y-1">
+      <a href="index.html" class="admin-link active"><span class="iconify" data-icon="material-symbols:dashboard-rounded" width="22"></span>Dashboard</a>
+      <a href="../admin/siswa.html" class="admin-link"><span class="iconify" data-icon="material-symbols:group-rounded" width="22"></span>Siswa</a>
+      <a href="../mentor/index.html" class="admin-link"><span class="iconify" data-icon="material-symbols:school-rounded" width="22"></span>Mentor</a>
+      <a href="../admin/kelas.html" class="admin-link"><span class="iconify" data-icon="material-symbols:book-rounded" width="22"></span>Kelas</a>
+      <a href="../admin/pembayaran.html" class="admin-link"><span class="iconify" data-icon="material-symbols:payments-rounded" width="22"></span>Pembayaran</a>
+      <a href="../admin/pengaturan.html" class="admin-link"><span class="iconify" data-icon="material-symbols:settings-rounded" width="22"></span>Pengaturan</a>
+    </nav>
+    <div class="p-4 border-t border-white/10">
+      <button onclick="localStorage.removeItem('genkiddo_token');localStorage.removeItem('genkiddo_user');window.location.href='../login.html'" class="admin-link w-full text-red-400 hover:bg-white/5">
+        <span class="iconify" data-icon="material-symbols:logout-rounded" width="22"></span>Keluar
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="flex-1 lg:ml-60">
+    <!-- Top Bar -->
+    <header class="sticky top-0 z-20 bg-white/90 backdrop-blur border-b border-neutral-100 px-4 md:px-6 py-3 flex items-center gap-3">
+      <button class="lg:hidden" onclick="document.getElementById('mobile-sidebar').classList.toggle('hidden')">
+        <span class="iconify" data-icon="material-symbols:menu-rounded" width="28"></span>
+      </button>
+      <span class="iconify text-[#EF7F1F]" data-icon="material-symbols:dashboard-rounded" width="24"></span>
+      <h1 class="text-lg font-poppins font-bold text-neutral-800">Dashboard Admin</h1>
+    </header>
+
+    <!-- Content -->
+    <div class="p-4 md:p-6 space-y-6 max-w-6xl mx-auto">
+
+      <!-- Stats Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-neutral-100">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-xs text-neutral-400 font-poppins">Total Siswa</p>
+              <p class="text-2xl font-bold font-poppins text-neutral-900 mt-1">246</p>
+              <p class="text-xs text-[#00A86B] font-poppins mt-1 flex items-center gap-1">
+                <span class="iconify" data-icon="material-symbols:trending-up-rounded" width="14"></span>+12 minggu ini
+              </p>
+            </div>
+            <div class="w-12 h-12 rounded-xl bg-[#FFF1E5] flex items-center justify-center">
+              <span class="iconify text-[#EF7F1F]" data-icon="material-symbols:group-rounded" width="24"></span>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-neutral-100">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-xs text-neutral-400 font-poppins">Total Mentor</p>
+              <p class="text-2xl font-bold font-poppins text-neutral-900 mt-1">18</p>
+              <p class="text-xs text-[#00A86B] font-poppins mt-1 flex items-center gap-1">
+                <span class="iconify" data-icon="material-symbols:trending-up-rounded" width="14"></span>+2 bulan ini
+              </p>
+            </div>
+            <div class="w-12 h-12 rounded-xl bg-[#E8F8F1] flex items-center justify-center">
+              <span class="iconify text-[#00A86B]" data-icon="material-symbols:school-rounded" width="24"></span>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-neutral-100">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-xs text-neutral-400 font-poppins">Total Kelas</p>
+              <p class="text-2xl font-bold font-poppins text-neutral-900 mt-1">12</p>
+              <p class="text-xs text-neutral-500 font-poppins mt-1">6 aktif, 6 selesai</p>
+            </div>
+            <div class="w-12 h-12 rounded-xl bg-[#EEF7FF] flex items-center justify-center">
+              <span class="iconify text-[#5E65F4]" data-icon="material-symbols:book-rounded" width="24"></span>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm border border-neutral-100">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-xs text-neutral-400 font-poppins">Pendapatan</p>
+              <p class="text-2xl font-bold font-poppins text-neutral-900 mt-1">Rp 89,5jt</p>
+              <p class="text-xs text-[#00A86B] font-poppins mt-1 flex items-center gap-1">
+                <span class="iconify" data-icon="material-symbols:trending-up-rounded" width="14"></span>+8% bulan ini
+              </p>
+            </div>
+            <div class="w-12 h-12 rounded-xl bg-[#FFF8E1] flex items-center justify-center">
+              <span class="iconify text-[#F5B704]" data-icon="material-symbols:payments-rounded" width="24"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Registrations & Quick Actions -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Table -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-neutral-100 lg:col-span-2 overflow-x-auto">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-bold font-poppins text-neutral-800">Pendaftaran Terbaru</h3>
+            <a href="../admin/siswa.html" class="text-sm text-[#EF7F1F] font-poppins font-medium hover:underline">Lihat Semua</a>
+          </div>
+          <table class="w-full text-sm font-poppins">
+            <thead>
+              <tr class="text-left text-neutral-400 text-xs border-b border-neutral-100">
+                <th class="pb-3 font-medium">Nama</th>
+                <th class="pb-3 font-medium">Kelas</th>
+                <th class="pb-3 font-medium">Tanggal</th>
+                <th class="pb-3 font-medium">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-b border-neutral-50">
+                <td class="py-3 text-neutral-800 font-medium">Aisyah Putri</td>
+                <td class="py-3 text-neutral-500">Coding Dasar</td>
+                <td class="py-3 text-neutral-500">01 Jul 2026</td>
+                <td class="py-3"><span class="text-xs bg-[#E8F8F1] text-[#00A86B] px-3 py-1 rounded-full font-medium">Aktif</span></td>
+              </tr>
+              <tr class="border-b border-neutral-50">
+                <td class="py-3 text-neutral-800 font-medium">Bima Sakti</td>
+                <td class="py-3 text-neutral-500">Literasi Digital</td>
+                <td class="py-3 text-neutral-500">29 Jun 2026</td>
+                <td class="py-3"><span class="text-xs bg-[#FFF8E1] text-[#F5B704] px-3 py-1 rounded-full font-medium">Pending</span></td>
+              </tr>
+              <tr class="border-b border-neutral-50">
+                <td class="py-3 text-neutral-800 font-medium">Citra Ayu</td>
+                <td class="py-3 text-neutral-500">Etika Teknologi</td>
+                <td class="py-3 text-neutral-500">28 Jun 2026</td>
+                <td class="py-3"><span class="text-xs bg-[#E8F8F1] text-[#00A86B] px-3 py-1 rounded-full font-medium">Aktif</span></td>
+              </tr>
+              <tr class="border-b border-neutral-50">
+                <td class="py-3 text-neutral-800 font-medium">Dimas Anggara</td>
+                <td class="py-3 text-neutral-500">Coding Dasar</td>
+                <td class="py-3 text-neutral-500">27 Jun 2026</td>
+                <td class="py-3"><span class="text-xs bg-red-50 text-red-500 px-3 py-1 rounded-full font-medium">Dibatalkan</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 text-neutral-800 font-medium">Elsa Safira</td>
+                <td class="py-3 text-neutral-500">Literasi Digital</td>
+                <td class="py-3 text-neutral-500">25 Jun 2026</td>
+                <td class="py-3"><span class="text-xs bg-[#E8F8F1] text-[#00A86B] px-3 py-1 rounded-full font-medium">Aktif</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-neutral-100">
+          <h3 class="font-bold font-poppins text-neutral-800 mb-4">Aksi Cepat</h3>
+          <div class="space-y-3">
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl border border-neutral-100 hover:bg-neutral-50 transition">
+              <div class="w-10 h-10 rounded-lg bg-[#FFF1E5] flex items-center justify-center">
+                <span class="iconify text-[#EF7F1F]" data-icon="material-symbols:person-add-rounded" width="20"></span>
+              </div>
+              <div>
+                <p class="text-sm font-semibold font-poppins text-neutral-800">Tambah Siswa Baru</p>
+                <p class="text-xs text-neutral-400 font-poppins">Daftarkan siswa secara manual</p>
+              </div>
+            </a>
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl border border-neutral-100 hover:bg-neutral-50 transition">
+              <div class="w-10 h-10 rounded-lg bg-[#E8F8F1] flex items-center justify-center">
+                <span class="iconify text-[#00A86B]" data-icon="material-symbols:add-card-rounded" width="20"></span>
+              </div>
+              <div>
+                <p class="text-sm font-semibold font-poppins text-neutral-800">Buat Kelas Baru</p>
+                <p class="text-xs text-neutral-400 font-poppins">Jadwalkan kelas dan mentor</p>
+              </div>
+            </a>
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl border border-neutral-100 hover:bg-neutral-50 transition">
+              <div class="w-10 h-10 rounded-lg bg-[#EEF7FF] flex items-center justify-center">
+                <span class="iconify text-[#5E65F4]" data-icon="material-symbols:upload-file-rounded" width="20"></span>
+              </div>
+              <div>
+                <p class="text-sm font-semibold font-poppins text-neutral-800">Upload Materi</p>
+                <p class="text-xs text-neutral-400 font-poppins">Tambahkan modul pembelajaran</p>
+              </div>
+            </a>
+            <a href="#" class="flex items-center gap-3 p-3 rounded-xl border border-neutral-100 hover:bg-neutral-50 transition">
+              <div class="w-10 h-10 rounded-lg bg-[#FFF8E1] flex items-center justify-center">
+                <span class="iconify text-[#F5B704]" data-icon="material-symbols:bar-chart-rounded" width="20"></span>
+              </div>
+              <div>
+                <p class="text-sm font-semibold font-poppins text-neutral-800">Laporan Keuangan</p>
+                <p class="text-xs text-neutral-400 font-poppins">Rekap pendapatan bulan ini</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Sidebar Overlay -->
+<div id="mobile-sidebar" class="hidden fixed inset-0 z-40 lg:hidden">
+  <div class="absolute inset-0 bg-black/60" onclick="document.getElementById('mobile-sidebar').classList.toggle('hidden')"></div>
+  <aside class="relative w-72 h-full bg-[#171717] shadow-xl p-6 overflow-y-auto">
+    <div class="flex items-center justify-between mb-6">
+      <div class="flex items-center gap-3">
+        <img height="32" width="32" src="../images/logo-genkiddo.svg" alt="GenKiddo" class="w-8">
+        <span class="text-white font-bold font-poppins text-lg">GenKiddo</span>
+      </div>
+      <button onclick="document.getElementById('mobile-sidebar').classList.toggle('hidden')">
+        <span class="iconify text-white" data-icon="material-symbols:close-rounded" width="24"></span>
+      </button>
+    </div>
+    <nav class="space-y-1">
+      <a href="index.html" class="admin-link active"><span class="iconify" data-icon="material-symbols:dashboard-rounded" width="22"></span>Dashboard</a>
+      <a href="../admin/siswa.html" class="admin-link"><span class="iconify" data-icon="material-symbols:group-rounded" width="22"></span>Siswa</a>
+      <a href="../mentor/index.html" class="admin-link"><span class="iconify" data-icon="material-symbols:school-rounded" width="22"></span>Mentor</a>
+      <a href="../admin/kelas.html" class="admin-link"><span class="iconify" data-icon="material-symbols:book-rounded" width="22"></span>Kelas</a>
+      <a href="../admin/pembayaran.html" class="admin-link"><span class="iconify" data-icon="material-symbols:payments-rounded" width="22"></span>Pembayaran</a>
+      <a href="../admin/pengaturan.html" class="admin-link"><span class="iconify" data-icon="material-symbols:settings-rounded" width="22"></span>Pengaturan</a>
+    </nav>
+    <div class="mt-6 pt-6 border-t border-white/10">
+      <button onclick="localStorage.removeItem('genkiddo_token');localStorage.removeItem('genkiddo_user');window.location.href='../login.html'" class="admin-link w-full text-red-400 hover:bg-white/5">
+        <span class="iconify" data-icon="material-symbols:logout-rounded" width="22"></span>Keluar
+      </button>
+    </div>
+  </aside>
+</div>
+
+</body>
+</html>

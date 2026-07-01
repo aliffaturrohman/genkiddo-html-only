@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang Kami - GenKiddo Academy</title>
+  <meta name="description" content="Kenali GenKiddo Academy - platform edukasi koding dan AI untuk anak. Wujudkan talenta digital menuju Indonesia Emas 2045.">
+  <link rel="icon" type="image/svg+xml" href="images/logo-genkiddo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@iconify/iconify@latest/dist/iconify.min.js"></script>
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" class="fixed top-0 w-full z-50 transition-transform duration-500 bg-white shadow" style="transform: translateY(0);">
+    <div class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+      <a href="index.html"><img height="100" width="130" src="images/navbar-genkiddo.png" alt="GenKiddo" class="w-32"></a>
+      <div class="hidden lg:flex gap-8 items-center ml-auto mr-8">
+        <a href="index.html" class="font-medium transition text-gray-800 hover:text-orange-600">Beranda</a>
+        <a href="kursus.html" class="font-medium transition text-gray-800 hover:text-orange-600">Kursus</a>
+        <a href="partnership.html" class="font-medium transition text-gray-800 hover:text-orange-600">Partnership</a>
+        <a href="tentang.html" class="font-medium transition text-orange-600">Tentang Kami</a>
+      </div>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="login.html" class="auth-login-btn px-6 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Masuk</a>
+        <a href="dashboard/index.html" class="auth-dashboard-btn px-6 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Dashboard</a>
+        <button class="auth-logout-btn px-6 py-2 bg-red-500 text-white rounded-full hover:bg-red-600 transition" style="display:none" onclick="localStorage.removeItem('genkiddo_token');localStorage.removeItem('genkiddo_user');window.location.href='index.html'">Keluar</button>
+      </div>
+      <button id="mobile-menu-toggle" class="lg:hidden ml-auto" aria-label="Toggle Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="lg:hidden bg-white shadow-lg px-6 pb-4" style="display:none">
+      <div class="flex flex-col gap-4">
+        <a href="index.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Beranda</a>
+        <a href="kursus.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Kursus</a>
+        <a href="partnership.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Partnership</a>
+        <a href="tentang.html" class="font-medium text-lg text-orange-600">Tentang Kami</a>
+        <a href="login.html" class="auth-login-btn inline-block self-baseline px-6 md:px-12 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Masuk</a>
+        <a href="dashboard/index.html" class="auth-dashboard-btn inline-block self-baseline px-6 md:px-12 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Dashboard</a>
+        <button class="auth-logout-btn inline-block self-baseline px-6 md:px-12 py-2 bg-red-500 text-white rounded-full hover:bg-red-600 transition" style="display:none" onclick="localStorage.removeItem('genkiddo_token');localStorage.removeItem('genkiddo_user');window.location.href='index.html'">Keluar</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="overflow-x-hidden">
+    <!-- ========== HERO SECTION ========== -->
+    <section class="relative w-full h-screen bg-orange-500 overflow-hidden flex flex-col md:flex-row items-center">
+      <!-- Marquee images -->
+      <div class="absolute top-0 right-0 w-full md:w-1/2 h-full z-0 overflow-hidden flex flex-col justify-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-orange-500 via-transparent to-transparent z-10 hidden md:block"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-orange-500 via-transparent to-transparent z-10 block md:hidden"></div>
+        <div class="animate-marquee flex flex-row items-center h-full w-max">
+          <img src="images/bg-motion-photos.png" alt="Motion Photos" class="h-full w-auto object-cover opacity-80">
+          <img src="images/bg-motion-photos.png" alt="Motion Photos" class="h-full w-auto object-cover opacity-80">
+        </div>
+      </div>
+
+      <!-- Hero text -->
+      <div class="relative z-10 flex px-5 md:px-10 lg:px-20 items-center justify-start h-screen w-full mb-20 md:mb-0">
+        <div class="w-full lg:w-[45%] pt-64 md:pt-0">
+          <h1 class="text-white text-3xl md:text-5xl text-left font-poppins font-bold drop-shadow-md leading-normal md:leading-14">
+            Wujudkan Talenta Digital Menuju Indonesia Emas 2045
+          </h1>
+          <div class="text-white text-md mb-4 mt-0 md:mt-4 text-left">
+            <div class="text-white font-tiktok-sans text-sm w-full md:w-150 md:text-lg">
+              Mengusung pendekatan gamifikasi, personalisasi, dan asisten virtual berbasis AI, GenKiddo dirancang untuk menghadirkan pengalaman belajar yang personal dan sesuai dengan tahap perkembangan anak.
+            </div>
+          </div>
+          <div>
+            <a href="#apa-itu-genkiddo" onclick="document.getElementById('apa-itu-genkiddo').scrollIntoView({behavior:'smooth'})" class="flex px-6 py-2 bg-[#F5B704] font-bold text-white rounded-full hover:scale-105 hover:bg-[#ffc619] hover:shadow-lg transition duration-300 w-fit gap-2 items-center">
+              <span class="iconify" data-icon="ix:about" width="24"></span>
+              <span>Selengkapnya</span>
+            </a>
+          </div>
+
+          <!-- Stats -->
+          <div class="flex flex-wrap items-center justify-start gap-x-6 gap-y-3 mt-8 pt-6 border-t border-white/20 w-full">
+            <div class="flex flex-col text-left">
+              <span class="font-poppins font-black text-xl md:text-2xl text-white">143+</span>
+              <span class="font-tiktok-sans text-[11px] md:text-xs text-white/80 font-medium">Siswa Berpartisipasi</span>
+            </div>
+            <div class="hidden sm:block h-8 w-[1px] bg-white/20 self-center"></div>
+            <div class="flex flex-col text-left">
+              <span class="font-poppins font-black text-xl md:text-2xl text-white">150+</span>
+              <span class="font-tiktok-sans text-[11px] md:text-xs text-white/80 font-medium">Jam Kelas</span>
+            </div>
+            <div class="hidden sm:block h-8 w-[1px] bg-white/20 self-center"></div>
+            <div class="flex flex-col text-left">
+              <span class="font-poppins font-black text-xl md:text-2xl text-white">110+</span>
+              <span class="font-tiktok-sans text-[11px] md:text-xs text-white/80 font-medium">Karya Scratch</span>
+            </div>
+            <div class="hidden sm:block h-8 w-[1px] bg-white/20 self-center"></div>
+            <div class="flex flex-col text-left">
+              <span class="font-poppins font-black text-xl md:text-2xl text-white">9.5/10</span>
+              <span class="font-tiktok-sans text-[11px] md:text-xs text-white/80 font-medium">Kepuasan Wali</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== APA ITU GENKIDDO ========== -->
+    <section id="apa-itu-genkiddo" class="relative py-24 px-6 md:px-12 lg:px-20 overflow-hidden bg-slate-50/30">
+      <div class="absolute top-10 left-10 w-96 h-96 rounded-full bg-orange-100/40 blur-3xl -z-10"></div>
+      <div class="absolute bottom-10 right-10 w-96 h-96 rounded-full bg-blue-100/30 blur-3xl -z-10"></div>
+
+      <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-16 w-full">
+        <!-- Left: Visual -->
+        <div class="flex-1 w-full relative flex items-center justify-center min-h-[350px] md:min-h-[420px] rounded-[3rem] bg-gradient-to-br from-orange-100/30 to-blue-100/20 p-8 border border-white/80 shadow-[0_20px_50px_rgba(0,0,0,0.02)]">
+          <div class="absolute inset-0 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:16px_16px] opacity-60 rounded-[3rem]"></div>
+          <div class="relative z-10 w-64 md:w-80 h-auto float-anim" data-duration="6" data-distance="10">
+            <img src="images/kids-show-genkiddo.png" alt="GenKiddo Coding" class="object-contain w-full h-auto">
+          </div>
+          <!-- Floating AI badge -->
+          <div class="absolute top-10 right-6 md:right-12 bg-white/95 backdrop-blur-md border border-[#5E65F4]/25 p-3 rounded-2xl shadow-xl flex items-center gap-3 z-20 float-anim" data-duration="4" data-distance="8">
+            <div class="w-10 h-10 rounded-xl bg-[#5E65F4]/10 flex items-center justify-center shrink-0">
+              <img src="images/kiko-greeting.png" alt="Kiko" class="object-contain w-7 h-7">
+            </div>
+            <div class="text-left">
+              <span class="block text-[10px] font-bold text-[#5E65F4] uppercase tracking-wider font-poppins">AI Assistant</span>
+              <span class="block text-xs font-bold font-poppins text-neutral-800">Kiko Pendamping</span>
+            </div>
+          </div>
+          <!-- Floating project badge -->
+          <div class="absolute bottom-8 left-6 md:left-10 bg-white/95 backdrop-blur-md border border-orange-200 p-3 rounded-2xl shadow-xl flex items-center gap-3 z-20 float-anim" data-duration="4.5" data-distance="6">
+            <div class="w-8 h-8 rounded-lg bg-orange-100 flex items-center justify-center text-orange-500 text-lg">🚀</div>
+            <div class="text-left">
+              <span class="block text-[10px] font-bold text-orange-500 uppercase font-poppins">Gamifikasi</span>
+              <span class="block text-xs font-bold font-poppins text-neutral-800">Belajar Sambil Bermain</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Copy -->
+        <div class="flex-1 flex flex-col gap-6 w-full">
+          <div class="text-left space-y-3">
+            <h2 class="font-poppins font-bold text-2xl md:text-4xl text-neutral-900 text-left">
+              Dunia Koding & AI yang Penuh Keajaiban
+            </h2>
+            <p class="font-tiktok-sans text-sm md:text-base text-neutral-600 leading-relaxed">
+              Kami mendesain ulang cara anak usia sekolah dasar memahami teknologi—mengubah mereka dari penikmat pasif menjadi kreator masa depan.
+            </p>
+          </div>
+
+          <!-- Card 1 -->
+          <div class="bg-white border border-slate-100 p-6 rounded-3xl shadow-[0_10px_30px_rgba(0,0,0,0.02)] hover:shadow-lg transition-all duration-300 text-left border-l-4 border-l-[#EF7F1F] flex gap-4 stagger-children">
+            <div class="p-3 bg-orange-50 rounded-2xl h-fit shrink-0 text-[#EF7F1F]">
+              <span class="iconify" data-icon="solar:programming-bold-duotone" width="24"></span>
+            </div>
+            <div class="space-y-1">
+              <h3 class="font-poppins font-bold text-lg text-neutral-800">Platform Edukasi Koding & AI</h3>
+              <p class="font-tiktok-sans text-sm text-neutral-600 leading-relaxed font-medium">
+                Fokus pada pembelajaran algoritma dan teknologi kecerdasan buatan dengan kurikulum yang diadaptasi khusus usia si kecil agar mudah dipahami.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white border border-slate-100 p-6 rounded-3xl shadow-[0_10px_30px_rgba(0,0,0,0.02)] hover:shadow-lg transition-all duration-300 text-left border-l-4 border-l-[#5E65F4] flex gap-4 stagger-children">
+            <div class="p-3 bg-[#EAF2FF] rounded-2xl h-fit shrink-0 text-[#5E65F4]">
+              <span class="iconify" data-icon="solar:cpu-bold-duotone" width="24"></span>
+            </div>
+            <div class="space-y-2 w-full">
+              <h3 class="font-poppins font-bold text-lg text-[#5E65F4]">Kenalan dengan Kiko! 👋</h3>
+              <p class="font-tiktok-sans text-sm text-neutral-600 leading-relaxed font-medium">
+                Kiko adalah asisten belajar AI cerdas yang akan menemani dan membimbing si kecil di LMS GenKiddo, memberikan petunjuk kreatif saat ia menghadapi tantangan koding.
+              </p>
+              <div class="relative bg-[#EAF2FF]/40 border border-[#5E65F4]/10 p-3.5 rounded-2xl rounded-tl-none font-tiktok-sans text-xs text-neutral-700 italic shadow-sm mt-1">
+                <div class="absolute top-[-1px] left-[-9px] w-0 h-0 border-t-[8px] border-t-[#EAF2FF]/40 border-r-[8px] border-r-[#EAF2FF]/40 border-l-[8px] border-l-transparent border-b-[8px] border-b-transparent -skew-x-12"></div>
+                "Tenang saja! Jika kamu bingung menyelesaikan misi koding, aku siap bantu dengan petunjuk seru!"
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CORE VALUES ========== -->
+    <section id="core-values" class="flex flex-col items-center justify-center gap-4 py-20 w-full overflow-hidden">
+      <div class="font-bold font-poppins text-2xl md:text-3xl text-neutral-900 text-center">
+        Core Values
+      </div>
+      <div class="font-tiktok-sans text-xs md:text-base text-neutral-800 text-center px-10 lg:px-64">
+        GenKiddo percaya bahwa masa depan Indonesia dimulai dari pendidikan teknologi yang relevan, menyenangkan, dan dapat diakses semua.
+      </div>
+      <div class="flex flex-wrap w-full md:w-3/4 lg:w-1/2 px-5 lg:px-0 mt-8">
+        <!-- Value 1: Fun Learning -->
+        <div class="w-full md:w-1/2 px-2 mb-6 md:order-1 stagger-children">
+          <div class="flex flex-row items-center gap-4 bg-white/50 p-3 rounded-2xl hover:shadow-lg transition-shadow duration-300">
+            <img src="images/creative-think.png" class="w-12 md:w-16 h-auto drop-shadow-md" alt="Fun Learning">
+            <div class="flex flex-col justify-between h-full py-1">
+              <div class="font-poppins font-semibold text-xl md:text-2xl text-orange-600">Fun Learning</div>
+              <div class="font-tiktok-sans text-xs md:text-base">Belajar harus menyenangkan</div>
+            </div>
+          </div>
+        </div>
+        <!-- Value 2: Accessible -->
+        <div class="w-full md:w-1/2 px-2 mb-6 md:order-3 stagger-children">
+          <div class="flex flex-row items-center gap-4 bg-white/50 p-3 rounded-2xl hover:shadow-lg transition-shadow duration-300">
+            <img src="images/accessible.png" class="w-12 md:w-16 h-auto drop-shadow-md" alt="Accessible">
+            <div class="flex flex-col justify-between h-full py-1">
+              <div class="font-poppins font-semibold text-xl md:text-2xl text-orange-600">Accessible</div>
+              <div class="font-tiktok-sans text-xs md:text-base">Mudah diakses dan terjangkau.</div>
+            </div>
+          </div>
+        </div>
+        <!-- Value 3: Adaptive -->
+        <div class="w-full md:w-1/2 px-2 mb-6 md:order-2 stagger-children">
+          <div class="flex flex-row items-center gap-4 bg-white/50 p-3 rounded-2xl hover:shadow-lg transition-shadow duration-300">
+            <img src="images/adaptive.png" class="w-12 md:w-16 h-auto drop-shadow-md" alt="Adaptive">
+            <div class="flex flex-col justify-between h-full py-1">
+              <div class="font-poppins font-semibold text-xl md:text-2xl text-orange-600">Adaptive</div>
+              <div class="font-tiktok-sans text-xs md:text-base">Kurikulum relevan & up-to-date.</div>
+            </div>
+          </div>
+        </div>
+        <!-- Value 4: Empowerment -->
+        <div class="w-full md:w-1/2 px-2 mb-6 md:order-4 stagger-children">
+          <div class="flex flex-row items-center gap-4 bg-white/50 p-3 rounded-2xl hover:shadow-lg transition-shadow duration-300">
+            <img src="images/empowerment.png" class="w-12 md:w-16 h-auto drop-shadow-md" alt="Empowerment">
+            <div class="flex flex-col justify-between h-full py-1">
+              <div class="font-poppins font-semibold text-xl md:text-2xl text-orange-600">Empowerment</div>
+              <div class="font-tiktok-sans text-xs md:text-base">Memberdayakan mentor kampus.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERITA GENKIDDO ========== -->
+    <section class="flex flex-col w-full items-center justify-center py-10 md:py-16 overflow-hidden">
+      <div class="flex flex-row items-center gap-4 md:gap-8 mb-4">
+        <div class="font-poppins font-bold text-2xl md:text-4xl text-neutral-900 text-center">
+          Cerita GenKiddo
+        </div>
+      </div>
+
+      <div class="flex flex-col md:flex-row gap-10 md:gap-14 items-center justify-center mt-6 px-5 md:px-16 lg:px-24 w-full">
+        <!-- Kiko image -->
+        <div class="w-full md:w-[38%] flex justify-center relative rounded-[3rem] bg-gradient-to-br from-[#EAF2FF]/50 to-[#FFF8E1]/30 p-8 border border-white/85 shadow-[0_20px_40px_rgba(94,101,244,0.04)]">
+          <div class="absolute inset-0 bg-[radial-gradient(#e5e7eb_1px,transparent_1px)] [background-size:12px_12px] opacity-40 rounded-[3rem]"></div>
+          <img src="images/kiko-greeting2.png" alt="Kiko GenKiddo" class="w-56 md:w-64 lg:w-72 h-auto drop-shadow-2xl hover:scale-105 transition-transform duration-500 cursor-pointer relative z-10 float-anim" data-duration="4" data-distance="10">
+          <div class="absolute top-6 left-6 text-3xl drop-shadow-md text-[#F5B704]">✨</div>
+          <div class="absolute bottom-8 right-6 text-2xl drop-shadow-md text-orange-400">🚀</div>
+          <div class="absolute top-12 right-6 p-2.5 bg-white/95 backdrop-blur-md rounded-xl border border-blue-100 shadow-lg text-[#5E65F4] text-xs font-bold font-poppins flex items-center gap-1.5 z-20 float-anim" data-duration="5" data-distance="6">
+            <span class="iconify" data-icon="solar:code-bold" width="14"></span>
+            <span>Hello!</span>
+          </div>
+        </div>
+
+        <!-- Story text -->
+        <div class="flex flex-col gap-4 w-full md:w-[58%] text-neutral-800">
+          <div class="bg-[#FFF8E1] border-2 border-[#F5B704] p-6 md:p-8 shadow-[6px_6px_0px_#F5B704] rounded-3xl text-sm md:text-base font-tiktok-sans relative hover:shadow-[8px_8px_0px_#F5B704] transition-shadow duration-300">
+            <h3 class="font-poppins font-bold text-xl md:text-2xl mb-3 text-[#E68A00]">Perjalanan GenKiddo Academy</h3>
+            <p class="mb-3 leading-relaxed">
+              Di era digital yang berlari sangat cepat, kami menyadari bahwa banyak anak hari ini hanya bertindak sebagai "konsumen" teknologi. Mereka asyik bermain gadget, namun seringkali kehilangan kesempatan berharga untuk mengembangkan logika berpikir kritis, pemecahan masalah, dan kreativitas yang ditawarkan oleh dunia <em>coding</em> dan kecerdasan buatan (AI).
+            </p>
+            <p class="mb-3 leading-relaxed">
+              Berawal dari Program Kreativitas Mahasiswa (PKM) Kemdiktisaintek tahun 2025, inisiatif mahasiswa yang peduli terhadap pendidikan masa depan ini terus berkembang menjadi GenKiddo Academy. Kami hadir untuk mematahkan stigma bahwa belajar teknologi itu kaku dan membosankan, menyulapnya menjadi sebuah petualangan <em>fun learning</em> yang ramah dan adaptif untuk setiap perkembangan anak.
+            </p>
+            <p class="leading-relaxed">
+              Perjalanan inovasi kami kian diperkuat di tahun 2026. Komitmen GenKiddo Academy dalam menghadirkan solusi edukasi teknologi mendapat pengakuan nasional yang luar biasa dengan meraih pendanaan Program Pembinaan Mahasiswa Wirausaha (P2MW) 2026 dari Kemdiktisaintek. Dukungan ini memicu semangat kami untuk terus menyempurnakan asisten belajar berbasis AI (Kiko) dan memperluas dampak literasi digital di Indonesia. 🏆
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VISI & MISI / SOCIAL BUKTI ========== -->
+    <section class="py-20 px-6 md:px-12 lg:px-20 w-full bg-gradient-to-br from-orange-50/50 to-amber-50/30 border-t-2 border-b-2 border-orange-100/50 overflow-hidden mt-10 rounded-[3rem] md:rounded-[5rem]">
+      <div class="max-w-6xl mx-auto flex flex-col lg:flex-row gap-12 items-center justify-between w-full">
+        <div class="flex-1 text-left space-y-4 max-w-lg">
+          <h2 class="font-poppins font-bold text-2xl md:text-4xl text-neutral-900 text-left">
+            Dampak Nyata yang Telah Kami Ciptakan ✨
+          </h2>
+          <p class="font-tiktok-sans text-sm md:text-base text-neutral-600 leading-relaxed">
+            GenKiddo Academy berkomitmen melahirkan generasi pencipta teknologi. Angka-angka ini merepresentasikan dedikasi kami dalam mengasah logika berpikir anak.
+          </p>
+          <div class="pt-2 hidden md:block">
+            <div class="flex gap-4 items-center">
+              <div class="flex -space-x-3">
+                <div class="w-8 h-8 rounded-full border-2 border-white bg-orange-400 flex items-center justify-center text-[10px] text-white font-bold font-poppins">G</div>
+                <div class="w-8 h-8 rounded-full border-2 border-white bg-[#5E65F4] flex items-center justify-center text-[10px] text-white font-bold font-poppins">K</div>
+                <div class="w-8 h-8 rounded-full border-2 border-white bg-emerald-500 flex items-center justify-center text-[10px] text-white font-bold font-poppins">A</div>
+              </div>
+              <p class="font-tiktok-sans text-xs text-neutral-500 font-semibold">Tumbuh bersama keluarga besar GenKiddo</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento grid stats -->
+        <div class="flex-1 w-full grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="bg-gradient-to-br from-[#FF6533] to-[#EF7F1F] text-white p-6 rounded-[2rem] shadow-lg relative overflow-hidden flex flex-col justify-between min-h-[180px] border border-orange-400/20 stagger-children">
+            <div class="absolute right-[-20px] top-[-20px] w-32 h-32 rounded-full bg-white/10 blur-xl"></div>
+            <div class="flex justify-between items-start">
+              <div class="p-3 bg-white/10 rounded-2xl border border-white/20"><span class="iconify" data-icon="solar:users-group-two-rounded-bold-duotone" width="24"></span></div>
+              <span class="text-[10px] font-bold font-poppins bg-white/20 px-2 py-0.5 rounded-full">Siswa</span>
+            </div>
+            <div class="mt-4">
+              <div class="font-poppins font-black text-4xl mb-1">143+</div>
+              <div class="font-poppins font-bold text-sm text-white/90">Anak Berpartisipasi</div>
+              <p class="font-tiktok-sans text-xs text-white/75 mt-1">Aktif menjelajah dunia koding dan AI.</p>
+            </div>
+          </div>
+
+          <div class="bg-white border-2 border-slate-100 p-6 rounded-[2rem] shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between min-h-[180px] stagger-children">
+            <div class="flex justify-between items-start">
+              <div class="p-3 bg-[#EAF2FF] rounded-2xl"><span class="iconify" data-icon="solar:clock-circle-bold-duotone" width="24" style="color:#5E65F4"></span></div>
+              <span class="text-[10px] font-bold font-poppins bg-slate-100 text-slate-500 px-2 py-0.5 rounded-full">Durasi</span>
+            </div>
+            <div class="mt-4">
+              <div class="font-poppins font-black text-4xl text-[#5E65F4] mb-1">150+</div>
+              <div class="font-poppins font-bold text-sm text-neutral-800">Jam Pembelajaran</div>
+              <p class="font-tiktok-sans text-xs text-neutral-500 mt-1">Kurikulum khusus perkembangan logika anak.</p>
+            </div>
+          </div>
+
+          <div class="bg-white border-2 border-slate-100 p-6 rounded-[2rem] shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between min-h-[180px] stagger-children">
+            <div class="flex justify-between items-start">
+              <div class="p-3 bg-[#FFF9E6] rounded-2xl"><span class="iconify" data-icon="solar:folder-with-files-bold-duotone" width="24" style="color:#F5B704"></span></div>
+              <span class="text-[10px] font-bold font-poppins bg-slate-100 text-slate-500 px-2 py-0.5 rounded-full">Kreativitas</span>
+            </div>
+            <div class="mt-4">
+              <div class="font-poppins font-black text-4xl text-[#F5B704] mb-1">110+</div>
+              <div class="font-poppins font-bold text-sm text-neutral-800">Karya Diciptakan</div>
+              <p class="font-tiktok-sans text-xs text-neutral-500 mt-1">Proyek game, animasi, dan karya Scratch.</p>
+            </div>
+          </div>
+
+          <div class="bg-white border-2 border-slate-100 p-6 rounded-[2rem] shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between min-h-[180px] stagger-children">
+            <div class="flex justify-between items-start">
+              <div class="p-3 bg-[#EAFDF3] rounded-2xl"><span class="iconify" data-icon="solar:heart-bold-duotone" width="24" style="color:#00A86B"></span></div>
+              <span class="text-[10px] font-bold font-poppins bg-slate-100 text-slate-500 px-2 py-0.5 rounded-full">Kepercayaan</span>
+            </div>
+            <div class="mt-4">
+              <div class="font-poppins font-black text-4xl text-[#00A86B] mb-1">9.5/10</div>
+              <div class="font-poppins font-bold text-sm text-neutral-800">Orang Tua Puas</div>
+              <p class="font-tiktok-sans text-xs text-neutral-500 mt-1">Wali murid mengapresiasi kemudahan dan manfaat.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DIDUKUNG OLEH ========== -->
+    <section class="flex flex-col items-center gap-4 py-10 md:py-16 px-10 md:px-20 overflow-hidden bg-white">
+      <div class="font-poppins text-2xl md:text-3xl text-center font-bold">
+        Didukung Oleh
+      </div>
+      <div class="font-tiktok-sans text-sm md:text-base text-center lg:w-1/3 text-neutral-600">
+        GenKiddo Academy merupakan hasil inisiatif mahasiswa yang mendapatkan dukungan dari:
+      </div>
+      <div class="w-full md:w-2/3 lg:w-1/3 mt-4">
+        <img src="images/supportedby.png" alt="Supported By" class="w-full drop-shadow-md">
+      </div>
+    </section>
+
+    <!-- ========== BANNER CONTACT ========== -->
+    <section class="w-full bg-[#FF6533] flex items-center justify-center flex-col py-16 md:py-24 px-4 md:px-10 gap-y-4 md:gap-y-7 relative overflow-hidden stagger-children">
+      <div class="absolute left-8 top-8 h-16 w-16 rounded-full bg-white/15 float-anim" data-duration="5" data-distance="12"></div>
+      <div class="absolute bottom-8 right-10 h-24 w-24 rounded-full bg-[#F5B704]/25 float-anim" data-duration="6" data-distance="14"></div>
+      <div class="font-poppins text-white text-xl md:text-4xl lg:text-5xl font-bold text-center w-full lg:w-2/3">Siap bantu anak Anda jadi kreator teknologi masa depan?</div>
+      <div class="text-[10px] md:text-lg lg:text-xl font-tiktok-sans text-white text-center relative z-10">Mulai petualangannya bersama GenKiddo Academy sekarang!</div>
+      <div class="flex flex-col md:flex-row gap-4 md:gap-8 items-center justify-center relative z-10">
+        <a href="login.html?redirect=/dashboard/daftar" class="bg-[#F5B704] text-[#474747] font-poppins text-lg font-bold h-14 px-10 shadow-lg shadow-orange-900/15 rounded-full inline-flex items-center gap-2">
+          <span class="iconify" data-icon="material-symbols:login-rounded" width="24"></span>
+          Daftar Sekarang
+        </a>
+        <a href="https://wa.me/6285177460848?text=Halo%20saya%20tertarik%20dengan%20produk%20GenKiddo%20Academy" target="_blank" class="bg-[#00A86B] text-white font-poppins text-lg font-bold h-14 px-10 shadow-lg shadow-green-900/15 rounded-full inline-flex items-center gap-2">
+          <span class="iconify" data-icon="ic:baseline-whatsapp" width="24"></span>
+          Tanya Via WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="w-full h-auto px-10 lg:px-20 bg-gradient-to-b from-[#F86300] to-[#FF9E4A] py-16">
+      <div class="flex flex-col md:flex-row gap-y-6 md:gap-y-0 justify-between gap-x-4">
+        <div class="flex flex-col justify-start">
+          <div class="mb-4"><img src="images/logo-white.svg" alt="genkiddo" class="w-44"></div>
+          <div class="w-full lg:w-[442px] text-white text-sm md:text-md font-normal font-tiktok-sans leading-normal text-justify">GenKiddo Academy adalah platform kursus Koding dan AI untuk anak usia sekolah dasar berbasis LMS. Dengan misi utama untuk memberdayakan generasi muda Indonesia dengan keterampilan digital untuk menghadapi tantangan masa depan.</div>
+        </div>
+        <div class="h-fit flex-col justify-start items-start gap-1.5 inline-flex">
+          <div class="text-white text-sm md:text-xl font-bold font-tiktok-sans">Informasi</div>
+          <div class="flex-col justify-start items-start gap-0.75 flex">
+            <a href="kursus.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Program Kursus</a>
+            <a href="partnership.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Program Partnership</a>
+            <a href="tentang.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Tentang Kami</a>
+            <a href="kebijakan-privasi.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Kebijakan Privasi</a>
+            <a href="syarat-ketentuan.html" class="text-white text-sm md:text-md font-normal font-tiktok-sans">Syarat dan Ketentuan</a>
+          </div>
+        </div>
+        <div class="flex-col justify-start items-start gap-1.5 inline-flex">
+          <div class="text-white text-sm md:text-xl font-bold font-tiktok-sans">Kontak Kami</div>
+          <div class="flex-col justify-start items-start gap-0.75 flex">
+            <div class="text-white text-sm md:text-md font-normal font-tiktok-sans">Email : info@genkiddo.id</div>
+            <div class="text-white text-sm md:text-md font-normal font-tiktok-sans">WA : +62851-7746-0848</div>
+          </div>
+          <div class="flex-col justify-start items-start gap-1.5 flex">
+            <div class="text-white text-sm md:text-md font-normal font-tiktok-sans">Jl. Teknik Kimia Keputih, Sukolilo<br>Surabaya, Jawa Timur 60111</div>
+          </div>
+        </div>
+        <div class="flex-col justify-start items-start gap-1.5 inline-flex">
+          <div class="text-white text-sm md:text-xl font-bold font-tiktok-sans">Ikuti Kami</div>
+          <a href="https://www.instagram.com/genkiddo.id" target="_blank" class="flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="#fff" d="M13.028 2c1.125.003 1.696.009 2.189.023l.194.007c.224.008.445.018.712.03c1.064.05 1.79.218 2.427.465c.66.254 1.216.598 1.772 1.153a4.9 4.9 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428c.012.266.022.487.03.712l.006.194c.015.492.021 1.063.023 2.188l.001.746v1.31a79 79 0 0 1-.023 2.188l-.006.194c-.008.225-.018.446-.03.712c-.05 1.065-.22 1.79-.466 2.428a4.9 4.9 0 0 1-1.153 1.772a4.9 4.9 0 0 1-1.772 1.153c-.637.247-1.363.415-2.427.465l-.712.03l-.194.006c-.493.014-1.064.021-2.189.023l-.746.001h-1.309a78 78 0 0 1-2.189-.023l-.194-.006a63 63 0 0 1-.712-.031c-1.064-.05-1.79-.218-2.428-.465a4.9 4.9 0 0 1-1.771-1.153a4.9 4.9 0 0 1-1.154-1.772c-.247-.637-.415-1.363-.465-2.428l-.03-.712l-.005-.194A79 79 0 0 1 2 13.028v-2.056a79 79 0 0 1 .022-2.188l.007-.194c.008-.225.018-.446.03-.712c.05-1.065.218-1.79.465-2.428A4.9 4.9 0 0 1 3.68 3.678a4.9 4.9 0 0 1 1.77-1.153c.638-.247 1.363-.415 2.428-.465c.266-.012.488-.022.712-.03l.194-.006a79 79 0 0 1 2.188-.023zM12 7a5 5 0 1 0 0 10a5 5 0 0 0 0-10m0 2a3 3 0 1 1 .001 6a3 3 0 0 1 0-6m5.25-3.5a1.25 1.25 0 0 0 0 2.5a1.25 1.25 0 0 0 0-2.5"/></svg>
+            <span class="text-white text-sm md:text-md font-normal font-tiktok-sans">@GenKiddo.id</span>
+          </a>
+          <a href="https://www.tiktok.com/@GenKiddo.id" target="_blank" class="flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="#fff" d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6c0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64c0 3.33 2.76 5.7 5.69 5.7c3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48"/></svg>
+            <span class="text-white text-sm md:text-md font-normal font-tiktok-sans">@GenKiddo.id</span>
+          </a>
+          <a href="https://facebook.com/GenKiddo.id" target="_blank" class="flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="#fff" d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95"/></svg>
+            <span class="text-white text-sm md:text-md font-normal font-tiktok-sans">@GenKiddo.id</span>
+          </a>
+          <a href="https://www.youtube.com/@GenKiddoAcademy" target="_blank" class="flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" fill-rule="evenodd"><path d="m12.593 23.258-.011.002-.071.035-.02.004-.014-.004-.071-.035q-.016-.005-.024.005l-.004.01-.017.428.005.02.01.013.104.074.015.004.012-.004.104-.074.012-.016.004-.017-.017-.427q-.004-.016-.017-.018m.265-.113-.013.002-.185.093-.01.01-.003.011.018.43.005.012.008.007.201.093q.019.005.029-.008l.004-.014-.034-.614q-.005-.018-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014-.034.614q.001.018.017.024l.015-.002.201-.093.01-.008.004-.011.017-.43-.003-.012-.01-.01z"/><path fill="#fff" d="M12 4c.855 0 1.732.022 2.582.058l1.004.048.961.057.9.061.822.064a3.8 3.8 0 0 1 3.494 3.423l.04.425.075.91c.07.943.122 1.971.122 2.954s-.052 2.011-.122 2.954l-.075.91-.04.425a3.8 3.8 0 0 1-3.495 3.423l-.82.063-.9.062-.962.057-1.004.048A62 62 0 0 1 12 20a62 62 0 0 1-2.582-.058l-1.004-.048-.961-.057-.9-.062-.822-.063a3.8 3.8 0 0 1-3.494-3.423l-.04-.425-.075-.91A41 41 0 0 1 2 12c0-.983.052-2.011.122-2.954l.075-.91.04-.425A3.8 3.8 0 0 1 5.73 4.288l.821-.064.9-.061.962-.057l1.004-.048A62 62 0 0 1 12 4m-2 5.575v4.85c0 .462.5.75.9.52l4.2-2.425a.6.6 0 0 0 0-1.04l-4.2-2.424a.6.6 0 0 0-.9.52Z"/></g></svg>
+            <span class="text-white text-sm md:text-md font-normal font-tiktok-sans">GenKiddo Academy</span>
+          </a>
+        </div>
+      </div>
+      <div class="flex item-end justify-center text-center text-white text-sm font-medium font-tiktok-sans leading-normal mt-10">© 2026, GenKiddo Academy - All Rights Reserved</div>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

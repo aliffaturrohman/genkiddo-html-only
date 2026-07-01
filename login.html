@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk - GenKiddo Academy</title>
+  <meta name="description" content="Masuk ke akun GenKiddo Academy untuk mengakses dashboard dan melanjutkan pembelajaran.">
+  <link rel="icon" type="image/svg+xml" href="images/logo-genkiddo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@iconify/iconify@latest/dist/iconify.min.js"></script>
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" class="fixed top-0 w-full z-50 transition-transform duration-500 bg-white shadow" style="transform: translateY(0);">
+    <div class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+      <a href="index.html"><img height="100" width="130" src="images/navbar-genkiddo.png" alt="GenKiddo" class="w-32"></a>
+      <div class="hidden lg:flex gap-8 items-center ml-auto mr-8">
+        <a href="index.html" class="font-medium transition text-gray-800 hover:text-orange-600">Beranda</a>
+        <a href="kursus.html" class="font-medium transition text-gray-800 hover:text-orange-600">Kursus</a>
+        <a href="partnership.html" class="font-medium transition text-gray-800 hover:text-orange-600">Partnership</a>
+        <a href="tentang.html" class="font-medium transition text-gray-800 hover:text-orange-600">Tentang Kami</a>
+      </div>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="login.html" class="auth-login-btn px-6 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Masuk</a>
+        <a href="dashboard/index.html" class="auth-dashboard-btn px-6 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Dashboard</a>
+        <button class="auth-logout-btn px-6 py-2 bg-red-500 text-white rounded-full hover:bg-red-600 transition" style="display:none" onclick="localStorage.removeItem('genkiddo_token');localStorage.removeItem('genkiddo_user');window.location.href='index.html'">Keluar</button>
+      </div>
+      <button id="mobile-menu-toggle" class="lg:hidden ml-auto" aria-label="Toggle Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="lg:hidden bg-white shadow-lg px-6 pb-4" style="display:none">
+      <div class="flex flex-col gap-4">
+        <a href="index.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Beranda</a>
+        <a href="kursus.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Kursus</a>
+        <a href="partnership.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Partnership</a>
+        <a href="tentang.html" class="font-medium text-lg text-gray-800 hover:text-orange-600">Tentang Kami</a>
+        <a href="login.html" class="auth-login-btn inline-block self-baseline px-6 md:px-12 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Masuk</a>
+        <a href="dashboard/index.html" class="auth-dashboard-btn inline-block self-baseline px-6 md:px-12 py-2 bg-[#EF7F1F] text-white rounded-full hover:bg-orange-600 transition" style="display:none">Dashboard</a>
+        <button class="auth-logout-btn inline-block self-baseline px-6 md:px-12 py-2 bg-red-500 text-white rounded-full hover:bg-red-600 transition" style="display:none" onclick="localStorage.removeItem('genkiddo_token');localStorage.removeItem('genkiddo_user');window.location.href='index.html'">Keluar</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== LOGIN SECTION ========== -->
+  <section class="relative min-h-screen flex items-center justify-center bg-[#FFFAF5] overflow-hidden pt-20 md:pt-0">
+    <!-- Decorative Orbs -->
+    <div class="absolute top-20 left-10 w-72 h-72 rounded-full bg-[#EF7F1F]/5 blur-3xl -z-10"></div>
+    <div class="absolute bottom-20 right-10 w-96 h-96 rounded-full bg-[#EF7F1F]/8 blur-3xl -z-10"></div>
+    <div class="absolute top-1/3 right-1/4 w-48 h-48 rounded-full bg-[#5E65F4]/5 blur-3xl -z-10"></div>
+
+    <!-- Floating Decorations -->
+    <div class="absolute top-24 left-[12%] w-20 h-auto float-anim pointer-events-none select-none" data-duration="4" data-distance="10">
+      <img src="images/planet1.svg" alt="" class="w-full">
+    </div>
+    <div class="absolute bottom-32 right-[10%] w-16 h-auto float-anim pointer-events-none select-none" data-duration="5" data-distance="12">
+      <img src="images/Bulan.svg" alt="" class="w-full">
+    </div>
+    <div class="absolute top-1/2 left-[8%] w-12 h-auto float-anim pointer-events-none select-none" data-duration="3.5" data-distance="8">
+      <img src="images/planet2.svg" alt="" class="w-full">
+    </div>
+    <div class="absolute bottom-1/4 right-[15%] w-14 h-auto rotate-anim pointer-events-none select-none" data-speed="15000">
+      <img src="images/pink_star.png" alt="" class="w-full">
+    </div>
+    <div class="absolute top-[15%] right-[12%] w-10 h-auto float-anim pointer-events-none select-none" data-duration="6" data-distance="7">
+      <img src="images/orange-star.svg" alt="" class="w-full">
+    </div>
+
+    <!-- Verification Alert Banner -->
+    <div id="verification-banner" class="absolute top-28 left-1/2 -translate-x-1/2 w-full max-w-lg px-4 z-10" style="display:none">
+      <div class="bg-green-50 border border-green-100 text-green-700 rounded-2xl px-6 py-4 flex items-center gap-3 shadow-md">
+        <span class="iconify" data-icon="solar:check-circle-bold-duotone" style="color:#00A86B;width:24px;height:24px" class="shrink-0"></span>
+        <div>
+          <p class="font-poppins font-bold text-sm">Email berhasil diverifikasi!</p>
+          <p class="font-tiktok-sans text-xs">Silakan masuk menggunakan email dan password Anda.</p>
+        </div>
+        <button type="button" class="ml-auto shrink-0 text-green-600 hover:text-green-800" onclick="this.parentElement.parentElement.style.display='none'">
+          <span class="iconify" data-icon="mdi:close" width="20" height="20"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Login Card -->
+    <div class="w-full max-w-md px-6 py-8 md:py-12">
+      <div class="bg-white rounded-3xl shadow-xl p-8 md:p-10 border border-orange-100/50">
+        <!-- Header -->
+        <div class="text-center mb-8">
+          <a href="index.html" class="inline-block mb-4"><img height="60" width="80" src="images/logo-genkiddo.svg" alt="GenKiddo" class="h-12 mx-auto"></a>
+          <h1 class="font-poppins text-2xl md:text-3xl font-bold text-neutral-800">Masuk</h1>
+          <p class="font-tiktok-sans text-sm text-neutral-500 mt-1">Silakan masuk ke akun GenKiddo Anda</p>
+        </div>
+
+        <!-- Error Message -->
+        <div id="login-error" class="bg-red-50 border border-red-100 text-red-700 rounded-xl px-4 py-3 mb-4 font-tiktok-sans text-sm" style="display:none">
+          <span id="login-error-text"></span>
+        </div>
+
+        <!-- Form -->
+        <form id="login-form" onsubmit="return handleLogin(event)" novalidate>
+          <!-- Email -->
+          <div class="mb-5">
+            <label for="email" class="block font-poppins font-semibold text-sm text-neutral-700 mb-1.5">Email</label>
+            <div class="relative">
+              <span class="absolute left-4 top-1/2 -translate-y-1/2 text-neutral-400">
+                <span class="iconify" data-icon="solar:letter-bold-duotone" width="20" height="20"></span>
+              </span>
+              <input type="email" id="email" name="email" placeholder="contoh@email.com" autocomplete="email"
+                class="w-full pl-11 pr-4 py-3 bg-neutral-50 border border-neutral-200 rounded-xl font-tiktok-sans text-sm text-neutral-800 placeholder-neutral-400 focus:outline-none focus:border-[#EF7F1F] focus:ring-2 focus:ring-orange-200/70 transition">
+            </div>
+            <p id="email-error" class="font-tiktok-sans text-xs text-red-500 mt-1" style="display:none"></p>
+          </div>
+
+          <!-- Password -->
+          <div class="mb-4">
+            <label for="password" class="block font-poppins font-semibold text-sm text-neutral-700 mb-1.5">Password</label>
+            <div class="relative">
+              <span class="absolute left-4 top-1/2 -translate-y-1/2 text-neutral-400">
+                <span class="iconify" data-icon="solar:lock-bold-duotone" width="20" height="20"></span>
+              </span>
+              <input type="password" id="password" name="password" placeholder="Masukkan password" autocomplete="current-password"
+                class="w-full pl-11 pr-12 py-3 bg-neutral-50 border border-neutral-200 rounded-xl font-tiktok-sans text-sm text-neutral-800 placeholder-neutral-400 focus:outline-none focus:border-[#EF7F1F] focus:ring-2 focus:ring-orange-200/70 transition">
+              <button type="button" onclick="togglePassword()" class="absolute right-4 top-1/2 -translate-y-1/2 text-neutral-400 hover:text-neutral-600 cursor-pointer" tabindex="-1" aria-label="Toggle password visibility">
+                <span id="password-toggle-icon" class="iconify" data-icon="solar:eye-bold-duotone" width="20" height="20"></span>
+              </button>
+            </div>
+            <p id="password-error" class="font-tiktok-sans text-xs text-red-500 mt-1" style="display:none"></p>
+          </div>
+
+          <!-- Lupa Password -->
+          <div class="text-right mb-6">
+            <a href="forgot-password.html" class="font-tiktok-sans text-sm text-[#EF7F1F] hover:text-orange-600 font-semibold hover:underline">Lupa Password?</a>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" id="login-submit" class="w-full bg-[#EF7F1F] hover:bg-orange-600 text-white font-poppins font-bold text-base py-3 rounded-full transition shadow-md shadow-orange-200/50 active:scale-95 disabled:opacity-60 disabled:cursor-not-allowed">
+            Masuk
+          </button>
+        </form>
+
+        <!-- Divider -->
+        <div class="flex items-center gap-4 my-6">
+          <div class="flex-1 h-px bg-neutral-200"></div>
+          <span class="font-tiktok-sans text-xs text-neutral-400">atau</span>
+          <div class="flex-1 h-px bg-neutral-200"></div>
+        </div>
+
+        <!-- Daftar Link -->
+        <p class="text-center font-tiktok-sans text-sm text-neutral-600">
+          Belum punya akun?
+          <a href="signup.html" class="text-[#EF7F1F] font-bold hover:text-orange-600 hover:underline">Daftar</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script>
+  // ========== HANDLE VERIFICATION BANNER ==========
+  (function() {
+    var params = new URLSearchParams(window.location.search);
+    if (params.get('verified') === 'true') {
+      document.getElementById('verification-banner').style.display = 'block';
+      // Clean URL
+      if (window.history.replaceState) {
+        window.history.replaceState({}, document.title, window.location.pathname);
+      }
+    }
+  })();
+
+  // ========== TOGGLE PASSWORD VISIBILITY ==========
+  function togglePassword() {
+    var pw = document.getElementById('password');
+    var icon = document.getElementById('password-toggle-icon');
+    if (pw.type === 'password') {
+      pw.type = 'text';
+      icon.setAttribute('data-icon', 'solar:eye-closed-bold-duotone');
+    } else {
+      pw.type = 'password';
+      icon.setAttribute('data-icon', 'solar:eye-bold-duotone');
+    }
+  }
+
+  // ========== HANDLE LOGIN ==========
+  function handleLogin(e) {
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var password = document.getElementById('password').value;
+    var emailErr = document.getElementById('email-error');
+    var passwordErr = document.getElementById('password-error');
+    var loginErr = document.getElementById('login-error');
+    var loginErrText = document.getElementById('login-error-text');
+    var submitBtn = document.getElementById('login-submit');
+
+    // Reset errors
+    emailErr.style.display = 'none';
+    passwordErr.style.display = 'none';
+    loginErr.style.display = 'none';
+
+    var hasError = false;
+
+    if (!email) {
+      emailErr.textContent = 'Email tidak boleh kosong';
+      emailErr.style.display = 'block';
+      hasError = true;
+    }
+    if (!password) {
+      passwordErr.textContent = 'Password tidak boleh kosong';
+      passwordErr.style.display = 'block';
+      hasError = true;
+    }
+
+    if (hasError) return false;
+
+    // Disable button
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Memproses...';
+
+    // Simulate login
+    setTimeout(function() {
+      localStorage.setItem('genkiddo_token', 'mock-token-' + Date.now());
+      localStorage.setItem('genkiddo_user', JSON.stringify({ role: 'parent' }));
+      window.location.href = 'dashboard/index.html';
+    }, 800);
+
+    return false;
+  }
+  </script>
+</body>
+</html>
